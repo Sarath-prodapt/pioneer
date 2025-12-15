@@ -1,0 +1,37 @@
+{
+  "features": [
+    "neighbourhood_group",
+    "neighbourhood",
+    "latitude",
+    "longitude",
+    "room_type",
+    "minimum_nights",
+    "number_of_reviews",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365"
+  ],
+  "categorical": [
+    "neighbourhood_group",
+    "neighbourhood",
+    "room_type"
+  ],
+  "numerical": [
+    "latitude",
+    "longitude",
+    "minimum_nights",
+    "number_of_reviews",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365"
+  ],
+  "dropped": [
+    "id",
+    "name",
+    "host_id",
+    "host_name",
+    "last_review"
+  ],
+  "target": "price",
+  "target_transform": "log1p"
+}
